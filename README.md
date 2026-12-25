@@ -1,40 +1,16 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Chayan Bain | Software Developer | Full Stack, Mobile and AI | Kolkata, India | 2+ years at iWebGenics"></p>
+<img src="profile/cover.svg" width="100%" alt="CHAYANBAIN4   /   KOLKATA, INDIA · Chayan Bain · Software Developer · Full stack   /   Mobile   /   Applied AI">
 
-<p align="center"><a href="https://chayanbain.in/"><img src="assets/portfolio.svg" width="31%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/chayanbain4/"><img src="assets/linkedin.svg" width="31%" alt="LinkedIn"></a> <a href="mailto:chayanbain4@gmail.com"><img src="assets/emailme.svg" width="31%" alt="Email me"></a></p>
+<a href="https://chayanbain.in/"><img src="profile/portfolio.svg" width="33%" alt="Portfolio"></a><a href="https://www.linkedin.com/in/chayanbain4/"><img src="profile/linkedin.svg" width="33%" alt="LinkedIn"></a><a href="mailto:chayanbain4@gmail.com"><img src="profile/email.svg" width="33%" alt="Email me"></a>
 
-<h2>Featured projects</h2>
+<img src="profile/experience.svg" width="100%" alt="01 · Professional experience · Full Stack Developer · 2024 – PRESENT · iWebGenics Private Limited · Web &amp; mobile · Built a CRM for Android and APIs for web applications. · Applied AI · Trained a 5.3M-parameter transformer using PyTorch. · Infrastructure · Deploy and maintain services with Docker and Nginx.">
 
-<p align="center"><a href="https://github.com/chayanbain4/Encrypted-Chat"><img src="assets/project1.svg" width="49%" alt="Encrypted Chat — Private messaging with live presence | React   ·   Socket.IO   ·   MongoDB"></a> <a href="https://github.com/chayanbain4/task-management-system"><img src="assets/project2.svg" width="49%" alt="Task Management — Kanban boards across web and mobile | Next.js   ·   Flutter   ·   PostgreSQL"></a></p>
+<a href="https://github.com/chayanbain4/Encrypted-Chat"><img src="profile/chat.svg" width="100%" alt="02 · Selected projects · Encrypted Chat · REAL-TIME WEB · Private conversations with end-to-end encryption and live presence. · React   /   Node.js   /   Socket.IO   /   MongoDB"></a>
 
-<h2>Tech stack</h2>
+<a href="https://github.com/chayanbain4/task-management-system"><img src="profile/tasks.svg" width="100%" alt="Task Management · WEB + MOBILE · Assign tasks, track deadlines and sync Kanban boards across devices. · Flutter   /   Next.js   /   PostgreSQL   /   Prisma"></a>
 
-<p align="center"><img src="assets/stack.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express. Apps: Flutter, React Native, Electron, PyQt. Data and AI: MongoDB, PostgreSQL, Python, PyTorch. Deployment: Docker, Nginx, Firebase, Linux."></p>
+<img src="profile/skills.svg" width="100%" alt="03 · Technical skills · Frontend · React, Next.js, TypeScript, Tailwind CSS · Backend · Node.js, Express, Python, FastAPI, Socket.IO · Mobile &amp; desktop · React Native, Flutter, Electron, PyQt · Databases · PostgreSQL, MongoDB, MySQL, Prisma · AI &amp; deployment · PyTorch, Docker, Nginx, Firebase">
 
-## Professional experience
+<img src="profile/education.svg" width="100%" alt="04 · Education · Master of Computer Applications · 2024   /   9.04 CGPA · Adamas University · Bachelor of Computer Applications · 2022   /   8.57 CGPA · Eminent College of Management and Technology">
 
+<a href="mailto:chayanbain4@gmail.com"><img src="profile/contact.svg" width="100%" alt="Let’s work together · chayanbain4@gmail.com"></a>
 
-**Full Stack Developer · iWebGenics Private Limited**  
-Kolkata, India · 2024 – Present
-
-- **AI and analytics** — Built reasoning APIs with FastAPI and DeepSeek, and trained a 5.3 million parameter transformer from scratch using PyTorch.
-- **Mobile CRM** — Developed an Android app for tracking leads, managing contacts and creating invoices in React Native.
-- **Desktop tools** — Built a Python desktop app that checks email syntax, looks up mail servers and tests SMTP responses.
-- **Production systems** — Deploy and maintain web applications on Linux servers using Docker and Nginx.
-
-<details>
-<summary><strong>Education &amp; selected certifications</strong></summary>
-
-- **MCA** · Adamas University · 2024 · CGPA 9.04
-- **BCA** · Eminent College of Management and Technology · 2022 · CGPA 8.57
-
-| Course | Provider |
-| --- | --- |
-| Parallel Programming in Java | Rice University |
-| Introduction to Cloud Computing | IBM |
-| Getting Started with AWS Machine Learning | AWS |
-
-</details>
-
----
-
-**Have a project or role in mind?** Reach me at [chayanbain4@gmail.com](mailto:chayanbain4@gmail.com).
