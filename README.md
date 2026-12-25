@@ -1,35 +1,17 @@
-<h1 align="center">Chayan Bain</h1>
-<p align="center">
-  <strong>Software Developer · Full Stack &amp; Mobile</strong><br>
-  Kolkata, India · 2+ years of professional experience
-</p>
-<p align="center">
-  <a href="https://chayanbain.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/chayanbain4/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:chayanbain4@gmail.com">Email me</a>
-</p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Chayan Bain | Software Developer | Full Stack, Mobile and AI | Kolkata, India | 2+ years at iWebGenics"></p>
 
-I build web and mobile apps at **iWebGenics Private Limited**. I work across the stack, from React interfaces and Node.js APIs to database design and production deployments.
+<p align="center"><a href="https://chayanbain.in/"><img src="assets/portfolio.svg" width="31%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/chayanbain4/"><img src="assets/linkedin.svg" width="31%" alt="LinkedIn"></a> <a href="mailto:chayanbain4@gmail.com"><img src="assets/emailme.svg" width="31%" alt="Email me"></a></p>
 
-I’m especially interested in how apps keep people in sync, whether they’re exchanging private messages or updating the same project board from different devices.
+<h2>Featured projects</h2>
 
-## Selected projects
+<p align="center"><a href="https://github.com/chayanbain4/Encrypted-Chat"><img src="assets/project1.svg" width="49%" alt="Encrypted Chat — Private messaging with live presence | React   ·   Socket.IO   ·   MongoDB"></a> <a href="https://github.com/chayanbain4/task-management-system"><img src="assets/project2.svg" width="49%" alt="Task Management — Kanban boards across web and mobile | Next.js   ·   Flutter   ·   PostgreSQL"></a></p>
 
-### [Encrypted Chat ↗](https://github.com/chayanbain4/Encrypted-Chat)
+<h2>Tech stack</h2>
 
-I built a real-time messaging app with end-to-end encryption. Socket.IO delivers messages and updates online status, while chat history lets people pick up where they left off.
-
-`React` `Node.js` `Express` `MongoDB` `Socket.IO`
-
-### [Task Management System ↗](https://github.com/chayanbain4/task-management-system)
-
-I built a Kanban workspace with a Next.js web app and a Flutter mobile app. Team members can assign tasks, track deadlines and see progress updates in real time. Admins manage access through role-based permissions.
-
-`Next.js` `Flutter` `Node.js` `PostgreSQL` `Prisma`
-
-**[View my portfolio ↗](https://chayanbain.in/)** &nbsp; · &nbsp; [Portfolio source](https://github.com/chayanbain4/Portfolio) &nbsp; · &nbsp; [All repositories](https://github.com/chayanbain4?tab=repositories)
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express. Apps: Flutter, React Native, Electron, PyQt. Data and AI: MongoDB, PostgreSQL, Python, PyTorch. Deployment: Docker, Nginx, Firebase, Linux."></p>
 
 ## Professional experience
+
 
 **Full Stack Developer · iWebGenics Private Limited**  
 Kolkata, India · 2024 – Present
@@ -38,16 +20,6 @@ Kolkata, India · 2024 – Present
 - **Mobile CRM** — Developed an Android app for tracking leads, managing contacts and creating invoices in React Native.
 - **Desktop tools** — Built a Python desktop app that checks email syntax, looks up mail servers and tests SMTP responses.
 - **Production systems** — Deploy and maintain web applications on Linux servers using Docker and Nginx.
-
-## Toolbox
-
-| Area | Technologies |
-| --- | --- |
-| Web | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
-| APIs & real-time systems | Node.js, Express, Socket.IO, Python, FastAPI |
-| Mobile & desktop | React Native, Flutter, Electron, PyQt |
-| Data | PostgreSQL, MongoDB, MySQL, Prisma |
-| AI & deployment | PyTorch, DeepSeek, Docker, Nginx, Firebase |
 
 <details>
 <summary><strong>Education &amp; selected certifications</strong></summary>
